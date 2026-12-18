@@ -140,7 +140,7 @@ def train(args):
         train_data, val_data = WasteDataset("train", augment=run.get("augment", False)), WasteDataset("val")
         weights = balanced_weights(train_data.labels) if use_weights else None
         write_json(path / "run.json", {
-            **row, "command": shlex.join([sys.executable, "-m", "src.train", *sys.argv[1:]]),
+            **row, "command": shlex.join(["python", "-m", "src.train", *sys.argv[1:]]),
             "freeze_commit": args.freeze_commit, "python": sys.version, "platform": platform.platform(),
             "device": str(device), "determinism_warn_only": device.type == "mps",
             "loss_weights_by_class": dict(zip(KEYS, weights.tolist())) if use_weights else None,
