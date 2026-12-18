@@ -1,0 +1,1 @@
+attempt,experiment_id,model_name,seed,learning_rate,batch_size,planned_epochs,completed_epochs,optimizer,loss_function,augmentation,pretrained,frozen_backbone,train_samples,validation_samples,best_validation_accuracy,best_validation_macro_f1,best_epoch,checkpoint_path,training_time,hardware,run_status,notes,test_accuracy,test_macro_f1,prediction_file

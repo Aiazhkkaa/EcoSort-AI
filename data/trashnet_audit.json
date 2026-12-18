@@ -1,0 +1,17 @@
+{
+  "sha256": "0bf472790f8b20e5c950d5b5012a9d38af0d3392efd65f8ce171334fc16b07c2",
+  "raw_counts": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "dimensions": {
+    "512x384": 2527
+  },
+  "decoded": 2527,
+  "invalid": [],
+  "extra_exact_rgb_copies": 3
+}

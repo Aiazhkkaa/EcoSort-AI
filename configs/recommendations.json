@@ -1,0 +1,6 @@
+{
+  "plastic": "Empty the item and check whether your local program accepts that plastic packaging.",
+  "paper_cardboard": "Keep it clean and dry. Check whether local paper collection accepts coated or soiled packaging.",
+  "glass": "Empty the bottle or jar. Check which glass container types your local collection accepts.",
+  "metal": "Empty the can and check whether the local metal collection accepts the item."
+}

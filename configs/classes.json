@@ -1,0 +1,6 @@
+{
+  "0": {"key": "plastic", "name": "Plastic"},
+  "1": {"key": "paper_cardboard", "name": "Paper"},
+  "2": {"key": "glass", "name": "Glass"},
+  "3": {"key": "metal", "name": "Metal"}
+}

@@ -1,0 +1,46 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/908/realwaste.zip",
+  "archive_sha256": "1ede08b32358ee62065bcc1c8cb47a2ece04e8dff5b1fb53342bb8750895b2f3",
+  "archive_bytes": 688545323,
+  "archive_image_counts": {
+    "Cardboard": 461,
+    "Food Organics": 411,
+    "Glass": 420,
+    "Metal": 790,
+    "Miscellaneous Trash": 495,
+    "Paper": 500,
+    "Plastic": 921,
+    "Textile Trash": 318,
+    "Vegetation": 436
+  },
+  "decoded_images": 4752,
+  "issues": 0,
+  "invalid_images": 0,
+  "byte_duplicate_rows": 0,
+  "pixel_duplicate_rows": 0,
+  "exact_duplicate_rows_excluded": 0,
+  "candidate_pairs": 1,
+  "cross_class_candidate_pairs": 0,
+  "candidate_groups": 0,
+  "manual_exclusions": [
+    "realwaste-main/RealWaste/Metal/Metal_217.jpg"
+  ],
+  "retained_images": 3091,
+  "near_duplicate_threshold": 10,
+  "split_seed": 42,
+  "validation_fraction": 0.2,
+  "split_counts": {
+    "train": {
+      "paper_cardboard": 769,
+      "glass": 336,
+      "metal": 631,
+      "plastic": 737
+    },
+    "val": {
+      "paper_cardboard": 192,
+      "glass": 84,
+      "metal": 158,
+      "plastic": 184
+    }
+  }
+}

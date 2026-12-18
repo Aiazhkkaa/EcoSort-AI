@@ -1,0 +1,18 @@
+{
+  "batch_size": 32,
+  "epochs": 12,
+  "weighted_loss": false,
+  "optional_runs": {
+    "E09": {"model": "finetune", "seed": 42, "lr": 0.0001, "weighted_loss": true}
+  },
+  "runs": {
+    "E01": {"model": "cnn", "seed": 42, "lr": 0.001},
+    "E02": {"model": "cnn", "seed": 123, "lr": 0.001},
+    "E03": {"model": "cnn", "seed": 2026, "lr": 0.001},
+    "E04": {"model": "finetune", "seed": 42, "lr": 0.0001},
+    "E05": {"model": "finetune", "seed": 123, "lr": 0.0001},
+    "E06": {"model": "finetune", "seed": 2026, "lr": 0.0001},
+    "E07": {"model": "frozen", "seed": 42, "lr": 0.0001},
+    "E08": {"model": "finetune", "seed": 42, "lr": 0.0001, "augment": true}
+  }
+}
