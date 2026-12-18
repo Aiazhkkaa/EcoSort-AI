@@ -4,6 +4,8 @@ EcoSort AI classifies household waste materials in photographs and provides conf
 
 **Status:** the student has approved a dedicated test collection of 300 personal phone photos, 75 per class. Only the public JPEG copies belong in this repository. The originals and full metadata remain private. This reference implementation uses Codex assistance. The course PDF restricts coding agents for assessed submissions. Disclose AI assistance accurately and follow the instructor's policy.
 
+[Experiment results, error analysis, and trained weights](docs/experiment_results.md)
+
 ## Development data
 
 | ID | Class | Train | Validation | Optional training weight |
@@ -69,4 +71,4 @@ python -m scripts.plot_errors
 python -m scripts.recompute_metrics results/final/predictions/E04_seed42.csv
 ```
 
-The evaluation writes per-run predictions, test metrics, grouped comparison statistics and the list of real wrong predictions. Review at least ten examples in `results/final/error_review.csv` and add suspected causes and explanations. Select the app checkpoint on validation results. To enable the demo, copy the chosen `best.pt` to `checkpoints/selected.pt` locally. See the [one-cell demo](notebooks/04_inference_demo.ipynb) and [methods and defense notes](docs/methods.md). Actual results, example photographs, checkpoint links and academic conclusions are pending. The [checklist](docs/traceability.md) tracks remaining course evidence.
+The evaluation writes per-run predictions, test metrics, grouped comparison statistics and the list of real wrong predictions. Review at least ten examples in `results/final/error_review.csv` and add suspected causes and explanations. Select the app checkpoint on validation results. To enable the demo, copy the chosen `best.pt` to `checkpoints/selected.pt` locally. See the [one-cell demo](notebooks/04_inference_demo.ipynb) and [methods and defense notes](docs/methods.md). The results and trained weights are available above. The one-cell demo accepts a downloaded validation-selected checkpoint. The [checklist](docs/traceability.md) tracks remaining course evidence.

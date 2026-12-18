@@ -1,0 +1,12 @@
+{
+  "cnn": {
+    "mean": 0.19498549987181682,
+    "sample_std": 0.008102576966249919
+  },
+  "finetune": {
+    "mean": 0.42464747689770355,
+    "sample_std": 0.0774047775736093
+  },
+  "finetune_minus_cnn_percentage_points": 22.966197702588673,
+  "augmentation_minus_control_percentage_points": 11.809649377924597
+}

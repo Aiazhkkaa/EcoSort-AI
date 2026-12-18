@@ -1,0 +1,46 @@
+{
+  "freeze_commit": "efaff458b32209ced1c95cd7d8e0fdec064e5852",
+  "models": {
+    "E01": {
+      "path": "results/runs/E01-20261218T192016-c97b2d/best.pt",
+      "attempt": "E01-20261218T192016-c97b2d",
+      "sha256": "9d10428af4a79401d2fd8eca210bd224a5a0c2794a31f4c6d07f96940519b5c2"
+    },
+    "E02": {
+      "path": "results/runs/E02-20261218T192411-27d67f/best.pt",
+      "attempt": "E02-20261218T192411-27d67f",
+      "sha256": "600e025badffb80316502af6045bd08a56340537fa6029deea4f79f2546de2e2"
+    },
+    "E03": {
+      "path": "results/runs/E03-20261218T192807-547bbd/best.pt",
+      "attempt": "E03-20261218T192807-547bbd",
+      "sha256": "a443d07b5ae482630c7508d7297be7516ba556047b0393c3889823f058d94020"
+    },
+    "E04": {
+      "path": "results/runs/E04-20261218T193204-114489/best.pt",
+      "attempt": "E04-20261218T193204-114489",
+      "sha256": "237df1337816d917ed5796de539936af714c98b5a1ebd71f06e5d44d1f9a841f"
+    },
+    "E05": {
+      "path": "results/runs/E05-20261218T193621-e7b721/best.pt",
+      "attempt": "E05-20261218T193621-e7b721",
+      "sha256": "f4e94938eec2234755779f658817fa54ffe3d9e0628bdc60fc02217c51c4f44d"
+    },
+    "E06": {
+      "path": "results/runs/E06-20261218T194035-b3a03f/best.pt",
+      "attempt": "E06-20261218T194035-b3a03f",
+      "sha256": "a5aa4ec0fdb3c9fb45aa0a0babc2fac156ef8e881c2de361e46fc9b9f0096506"
+    },
+    "E07": {
+      "path": "results/runs/E07-20261218T194450-938eea/best.pt",
+      "attempt": "E07-20261218T194450-938eea",
+      "sha256": "ce9b2275443628c05bf40753041927f897307cdd6cafb698b0e7fad3b9eedd58"
+    },
+    "E08": {
+      "path": "results/runs/E08-20261218T194848-c04004/best.pt",
+      "attempt": "E08-20261218T194848-c04004",
+      "sha256": "b8abac73191c99702a433e3b091adb18d2e3d8de2d1d51d339948981ad0daf5a"
+    }
+  },
+  "config_sha256": "66bf25b9fa3c30a61f161158c6c8e06a8a741ee56e5ba3a5a6af7ca9c703bdc6"
+}
