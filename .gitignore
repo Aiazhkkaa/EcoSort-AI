@@ -6,3 +6,4 @@ __pycache__/
 /data/train/
 /data/val/
 *.pt
+/data/test_labels.csv
