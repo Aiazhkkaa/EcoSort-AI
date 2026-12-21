@@ -31,7 +31,7 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-If train and validation images already exist, verify them with `python -m scripts.prepare_realwaste --verify`. With the code-only archive or a fresh clone, run `python -m scripts.prepare_realwaste` to download the official ZIP and reproduce the split. If you already downloaded the ZIP, supply `--archive /path/to/realwaste.zip`. When Python on macOS cannot verify HTTPS certificates, use the Python installer certificate setup or set `SSL_CERT_FILE` to the certificate bundle from `python -m certifi` before retrying.
+The repository includes the prepared RealWaste splits in [`data/train`](data/train) and [`data/val`](data/val). Verify them with `python -m scripts.prepare_realwaste --verify`. With the code-only archive, run `python -m scripts.prepare_realwaste` to download the official ZIP and reproduce the split. If you already downloaded the ZIP, supply `--archive /path/to/realwaste.zip`. When Python on macOS cannot verify HTTPS certificates, use the Python installer certificate setup or set `SSL_CERT_FILE` to the certificate bundle from `python -m certifi` before retrying.
 
 ```bash
 python -m scripts.plot_data

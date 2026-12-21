@@ -3,7 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 /data/source/
-/data/train/
-/data/val/
 *.pt
 /data/test_labels.csv
