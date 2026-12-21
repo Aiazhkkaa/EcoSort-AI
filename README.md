@@ -4,7 +4,22 @@ EcoSort AI classifies household waste materials in photographs and provides conf
 
 **Status:** the student has approved a dedicated test collection of 300 personal phone photos, 75 per class. Only the public JPEG copies belong in this repository. The originals and full metadata remain private. This reference implementation uses Codex assistance. The course PDF restricts coding agents for assessed submissions. Disclose AI assistance accurately and follow the instructor's policy.
 
+## Run the notebook in Colab
+
+[Open in Google Colab](https://colab.research.google.com/github/Aiazhkkaa/EcoSort-AI/blob/main/notebooks/EcoSort-Study-Colab.ipynb) · [View the notebook on GitHub](notebooks/EcoSort-Study-Colab.ipynb)
+
+Select a GPU under **Runtime → Change runtime type** and run the cells from top to bottom. The notebook shows the Python code for one training step, all eight experiments, validation, and the final test. It writes new tables and a plot to `/content/ecosort-notebook-results`.
+
+| Split | Source | Images |
+| --- | --- | ---: |
+| [Training](data/train) | RealWaste | 2,473 |
+| [Validation](data/val) | RealWaste | 618 |
+| [Test](data/test) | Student phone photos | 300 |
+
 [Experiment results, error analysis, and trained weights](docs/experiment_results.md)
+
+<details>
+<summary>Reference implementation and command-line instructions</summary>
 
 ## Development data
 
@@ -72,3 +87,5 @@ python -m scripts.recompute_metrics results/final/predictions/E04_seed42.csv
 ```
 
 The evaluation writes per-run predictions, test metrics, grouped comparison statistics and the list of real wrong predictions. Review at least ten examples in `results/final/error_review.csv` and add suspected causes and explanations. Select the app checkpoint on validation results. To enable the demo, copy the chosen `best.pt` to `checkpoints/selected.pt` locally. See the [one-cell demo](notebooks/04_inference_demo.ipynb) and [methods and defense notes](docs/methods.md). The results and trained weights are available above. The one-cell demo accepts a downloaded validation-selected checkpoint. The [checklist](docs/traceability.md) tracks remaining course evidence.
+
+</details>
