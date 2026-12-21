@@ -66,7 +66,7 @@ python -m scripts.freeze_test_set --verify-commit FULL_COMMIT_SHA
 
 ## Train and evaluate
 
-Use [Colab training](notebooks/02_training.ipynb) for the GPU workflow. Replace `FULL_COMMIT_SHA` with the exact verified freeze commit in the command below. On Colab, checkpoint files are ephemeral unless copied to persistent storage.
+For the command-line workflow, replace `FULL_COMMIT_SHA` with the exact verified freeze commit in the command below. On Colab, checkpoint files are ephemeral unless copied to persistent storage.
 
 ```bash
 for run in E01 E02 E03 E04 E05 E06 E07 E08; do
